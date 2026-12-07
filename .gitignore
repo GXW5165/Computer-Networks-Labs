@@ -13,3 +13,14 @@ tcp_stack
 __pycache__/
 *.pyc
 
+
+# 本地 Makefile 生成的实验程序
+http-server
+router
+ip_lookup
+mospfd
+hub
+switch
+
+/labs/lab-01-socket-programming/keys/
+/labs/lab-06-ip-route-lookup/res.txt
